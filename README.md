@@ -1,1 +1,1 @@
-# kalkulator-drifow-perski
+# kalkulator drifow perski
